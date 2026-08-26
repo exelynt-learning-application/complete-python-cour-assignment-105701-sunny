@@ -1,0 +1,147 @@
+# Git Installation, Configuration, and Basic Commands
+
+## 1. How to Install Git on a Computer
+
+Git can be installed by downloading it from the official Git website.
+
+### For Windows
+
+1. Download Git from the official Git website.
+2. Run the installer.
+3. Follow the installation instructions.
+4. Open **Git Bash** or Command Prompt.
+5. Verify the installation by running:
+
+```bash
+git --version
+```
+
+### For macOS
+
+Git can be installed using the terminal:
+
+```bash
+git --version
+```
+
+If Git is not installed, macOS may prompt you to install the required developer tools. Git can also be installed using Homebrew:
+
+```bash
+brew install git
+```
+
+### For Linux
+
+Use the package manager. For Ubuntu or Debian:
+
+```bash
+sudo apt update
+sudo apt install git
+```
+
+After installation, verify Git:
+
+```bash
+git --version
+```
+
+---
+
+## 2. Configure Git with Username and Email
+
+After installing Git, configure your username and email address. This information is attached to your commits.
+
+Set the username:
+
+```bash
+git config --global user.name "Your Name"
+```
+
+Set the email address:
+
+```bash
+git config --global user.email "your@email.com"
+```
+
+To check the configuration:
+
+```bash
+git config --global --list
+```
+
+---
+
+## 3. Purpose of `git init`
+
+The `git init` command is used to initialize a new Git repository in a project folder.
+
+Example:
+
+```bash
+git init
+```
+
+This command creates a hidden `.git` folder, which contains the files and information Git needs to track changes in the project.
+
+---
+
+## 4. Use of `git status`, `git add`, and `git commit`
+
+### `git status`
+
+The `git status` command shows the current state of the repository. It displays modified, staged, and untracked files.
+
+```bash
+git status
+```
+
+### `git add`
+
+The `git add` command adds changes to the staging area before committing them.
+
+To add a specific file:
+
+```bash
+git add filename
+```
+
+To add all changed files:
+
+```bash
+git add .
+```
+
+### `git commit`
+
+The `git commit` command saves the staged changes to the Git repository with a descriptive message.
+
+```bash
+git commit -m "Added new features"
+```
+
+---
+
+## 5. How to View Git Commit History
+
+The `git log` command is used to view the commit history of a repository.
+
+```bash
+git log
+```
+
+This displays information such as:
+
+* Commit ID
+* Author name
+* Date and time
+* Commit message
+
+For a shorter version of the commit history, use:
+
+```bash
+git log --oneline
+```
+
+## Conclusion
+
+Git is a version control system that helps developers track changes, manage project versions, and collaborate with others. Basic commands such as `git init`, `git status`, `git add`, `git commit`, and `git log` are essential for managing a Git project. Git can also be connected with platforms such as GitHub to store and share repositories online.
