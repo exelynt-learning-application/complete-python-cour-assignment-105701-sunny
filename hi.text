@@ -1,0 +1,170 @@
+# Git Branching, Merging and Repository Management
+
+## Introduction
+
+Git branching and repository management are important features of Git that allow developers to work on different features independently without affecting the main project. Branches can later be merged, conflicts can be resolved, and the project can be synchronized with a remote repository such as GitHub.
+
+## 1. Create a New Git Project
+
+First, create a project folder and initialize it as a Git repository.
+
+```bash
+mkdir git-branching-project
+cd git-branching-project
+git init
+```
+
+Create a file and add some initial content:
+
+```bash
+echo "# Git Branching Project" > README.md
+```
+
+Check the repository status:
+
+```bash
+git status
+```
+
+Add and commit the file:
+
+```bash
+git add README.md
+git commit -m "Initial commit"
+```
+
+## 2. Create and Manage Branches
+
+To view the existing branches, use:
+
+```bash
+git branch
+```
+
+Create a new branch:
+
+```bash
+git branch feature
+```
+
+Switch to the new branch:
+
+```bash
+git switch feature
+```
+
+Alternatively, create and switch to a branch using:
+
+```bash
+git switch -c feature
+```
+
+## 3. Make Changes and Commit on a Branch
+
+After switching to the feature branch, make changes to the project.
+
+```bash
+echo "This is a new feature." >> README.md
+```
+
+Check the changes:
+
+```bash
+git status
+```
+
+Add and commit the changes:
+
+```bash
+git add README.md
+git commit -m "Added new feature"
+```
+
+## 4. Merge a Branch
+
+Switch back to the main branch:
+
+```bash
+git switch main
+```
+
+Merge the feature branch into the main branch:
+
+```bash
+git merge feature
+```
+
+After merging successfully, the changes from the feature branch will be included in the main branch.
+
+## 5. Resolve Merge Conflicts
+
+A merge conflict can occur when the same part of a file is modified differently in two branches.
+
+When a conflict occurs, Git marks the conflicting sections in the file. Edit the file manually and choose the correct content.
+
+After resolving the conflict:
+
+```bash
+git add README.md
+git commit -m "Resolved merge conflict"
+```
+
+## 6. Delete a Branch
+
+After successfully merging a branch, it can be deleted:
+
+```bash
+git branch -d feature
+```
+
+To force delete an unmerged branch:
+
+```bash
+git branch -D feature
+```
+
+## 7. Connect the Local Repository to GitHub
+
+Create a new repository on GitHub and connect it to the local project using:
+
+```bash
+git remote add origin https://github.com/username/repository-name.git
+```
+
+Check the configured remote repository:
+
+```bash
+git remote -v
+```
+
+## 8. Push the Project to GitHub
+
+Push the main branch to GitHub:
+
+```bash
+git push -u origin main
+```
+
+After the first push, future changes can be uploaded using:
+
+```bash
+git push
+```
+
+## 9. Synchronize Changes from GitHub
+
+To download and merge the latest changes from the remote repository:
+
+```bash
+git pull origin main
+```
+
+To download changes without automatically merging them:
+
+```bash
+git fetch
+```
+
+## Conclusion
+
+In this assignment, I learned how to create and manage Git branches, make commits on different branches, merge branches into the main branch, resolve merge conflicts, and manage a remote repository using GitHub. These Git features are essential for version control and collaborative software development.
