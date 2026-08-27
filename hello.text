@@ -1,0 +1,30 @@
+Yes. If you need to submit the assignment, you can use this structure:
+
+Python Installation and Environment Setup
+Objective
+
+To install Python, configure a development environment using VS Code or PyCharm, and verify the installation by executing a simple Python program.
+
+Steps Performed
+Downloaded and installed Python from the official Python website.
+During installation, enabled the “Add Python to PATH” option.
+Verified the Python installation using the terminal/command prompt:
+python --version
+
+Installed Visual Studio Code (VS Code) as the development environment.
+Installed the Python extension in VS Code.
+Created a new Python file named hello.py.
+Added the following program:
+print("Hello, World!")
+
+Executed the program using VS Code's Run Python File option.
+Confirmed that the output was displayed successfully:
+Hello, World!
+
+Result
+
+Python was successfully installed and configured with VS Code. The simple Python program executed successfully, confirming that the Python development environment is working correctly.
+
+Conclusion
+
+The Python installation and environment setup assignment was completed successfully. The configured IDE can now be used to develop and run Python programs.
