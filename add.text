@@ -1,0 +1,36 @@
+Python Variables and Data Types
+Objective
+
+To create a Python program that demonstrates the use of different data types such as integers, floats, strings, and booleans. The program will declare variables, assign values, and display them using the print() function.
+
+Program
+# Python Variables and Data Types
+
+age = 20                 # Integer
+height = 5.8             # Float
+name = "Rahul"           # String
+is_student = True        # Boolean
+
+print("Name:", name)
+print("Age:", age)
+print("Height:", height)
+print("Is Student:", is_student)
+
+Output
+Name: Rahul
+Age: 20
+Height: 5.8
+Is Student: True
+
+Explanation
+Integer (int) – Stores whole numbers, such as 20.
+Float (float) – Stores decimal numbers, such as 5.8.
+String (str) – Stores text, such as "Rahul".
+Boolean (bool) – Stores either True or False.
+Result
+
+The program was executed successfully and displayed the values of variables using different Python data types.
+
+Conclusion
+
+This assignment demonstrates how to declare variables, assign values of different data types, and display those values using Python's print() function.
